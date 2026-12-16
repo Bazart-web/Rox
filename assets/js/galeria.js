@@ -18,6 +18,7 @@ let focoAntes = null;
 function calcularFotos(){
   fotos = [];
   DATOS.productos.forEach(p => {
+    if(p.personalizado) return; //"Pedido personalizado" no va en la galeria
     if(temporada !== 'todo' && !p.categorias.includes(temporada)) return;
     p.fotos.forEach((ruta, n) => fotos.push({p: p, ruta: ruta, n: n}));
   });
@@ -38,8 +39,8 @@ function itemFoto(f, k){
 function renderFiltrosGaleria(){
   const botones = [['todo', 'Todo', null]].concat(DATOS.categorias.map(c => [c.id, c.nombre, null]));
   document.getElementById('filtros_galeria').innerHTML = botones.map(([id, texto]) => {
-    const n = id === 'todo' ? DATOS.productos.reduce((s, p) => s + p.fotos.length, 0)
-                            : piezasDe(DATOS, id).reduce((s, p) => s + p.fotos.length, 0);
+    const obras = (id === 'todo' ? DATOS.productos : piezasDe(DATOS, id)).filter(p => !p.personalizado);
+    const n = obras.reduce((s, p) => s + p.fotos.length, 0);
     return `<button type="button" class="filtro" data-temporada="${esc(id)}" aria-pressed="${id === temporada}">${esc(texto)}
        <span class="filtro-cuenta" aria-hidden="true">${n}</span><span class="visually-hidden"> (${n} ${plural(n, 'foto', 'fotos')})</span></button>`;
   }).join('');
