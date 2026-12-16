@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es-MX" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://cdn.jsdelivr.net; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <title>Galería | Rox Bazart</title>
+    <meta name="description" content="Fotos de los trabajos de Rox Bazart: coronas, catrinas, amigurumis, osos de recuerdo, dulceros y más.">
+    <meta name="theme-color" content="#FDDEEB">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Rox Bazart">
+    <meta property="og:title" content="Galería | Rox Bazart">
+    <meta property="og:description" content="Fotos de los trabajos de Rox Bazart para cada fiesta del año.">
+    <meta property="og:url" content="https://bazart-web.github.io/galeria.html">
+    <meta property="og:image" content="https://bazart-web.github.io/assets/img/marca/og-rox-bazart.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script src="assets/js/tema.js"></script>
+    <link rel="icon" href="assets/img/marca/favicon-64.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/marca/apple-touch-icon.png">
+    <link rel="preload" href="assets/fonts/corben-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body data-pagina="galeria">
+
+    <a href="#contenido" class="salto-contenido">Saltar al contenido</a>
+    <header id="encabezado"></header>
+    <noscript><p class="aviso-noscript">La galería necesita JavaScript. También puedes ver los trabajos en Instagram: @roxizg7.</p></noscript>
+
+    <main id="contenido">
+      <section class="cabecera feston" aria-labelledby="titulo_pagina">
+        <div class="contenedor">
+          <h1 id="titulo_pagina">Galería</h1>
+          <p class="cabecera-texto">Las fotos completas de los trabajos de Rox Bazart. Toca una para verla en grande y pasar a la siguiente.</p>
+        </div>
+      </section>
+
+      <section class="seccion seccion-catalogo" aria-labelledby="fotos_titulo">
+        <div class="contenedor">
+          <h2 class="visually-hidden" id="fotos_titulo">Fotos</h2>
+          <div class="barra-filtros">
+            <div class="filtros" id="filtros_galeria" role="group" aria-label="Filtrar fotos por temporada"></div>
+          </div>
+          <p class="conteo" id="conteo_fotos" aria-live="polite"></p>
+
+          <!-- Fotos de data/productos.json, de 30 en 30 -->
+          <ul class="muro" id="muro_fotos" aria-busy="true">
+            <li class="cargando">Cargando fotos...</li>
+          </ul>
+          <div class="ver-mas">
+            <button type="button" class="boton boton-secundario" id="mas_fotos" hidden>Ver más fotos</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Visor de fotos (lo llena galeria.js); las flechas del teclado tambien cambian de foto -->
+    <div class="modal fade visor" id="modal_foto" tabindex="-1" aria-labelledby="modal_foto_titulo" aria-hidden="true">
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-fullscreen-md-down">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title" id="modal_foto_titulo">Foto</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <figure class="visor-imagen" id="visor_imagen"></figure>
+            <button type="button" class="visor-flecha visor-anterior" id="visor_anterior">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#anterior"></use></svg><span class="visually-hidden">Foto anterior</span>
+            </button>
+            <button type="button" class="visor-flecha visor-siguiente" id="visor_siguiente">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#siguiente"></use></svg><span class="visually-hidden">Foto siguiente</span>
+            </button>
+          </div>
+          <div class="visor-pie">
+            <p class="visor-posicion" id="visor_posicion" aria-live="polite"></p>
+            <div class="visor-acciones" id="visor_acciones"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer id="pie"></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/galeria.js"></script>
+  </body>
+</html>

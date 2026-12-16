@@ -1,0 +1,72 @@
+[
+  {
+    "id": "navidad",
+    "nombre": "Navidad",
+    "evento": "Navidad",
+    "cuando": "Diciembre",
+    "fecha": "12-25",
+    "anticipacion": 45,
+    "descripcion": "Coronas, muñequitas de jengibre, duendes, arreglos y dulces decorados para diciembre.",
+    "portada": "navidad/munequitas-jengibre-sentadas-1"
+  },
+  {
+    "id": "thanksgiving",
+    "nombre": "Thanksgiving",
+    "evento": "Thanksgiving",
+    "cuando": "Noviembre",
+    "fecha": "11-jueves-4",
+    "anticipacion": 30,
+    "descripcion": "Pavos, espantapájaros y centros de mesa de otoño para dar gracias.",
+    "portada": "thanksgiving/centro-mesa-pavo-1"
+  },
+  {
+    "id": "memory",
+    "nombre": "Memory",
+    "evento": null,
+    "cuando": "Todo el año",
+    "fecha": null,
+    "anticipacion": 0,
+    "descripcion": "Ositos y peluches hechos con la ropa de alguien especial, para guardar su recuerdo.",
+    "portada": "memory/osito-recuerdo-camisa-blanca-1"
+  },
+  {
+    "id": "san-valentin",
+    "nombre": "San Valentín",
+    "evento": "San Valentín",
+    "cuando": "Febrero",
+    "fecha": "02-14",
+    "anticipacion": 50,
+    "descripcion": "Dulceros, paletas y detalles con corazones para el 14 de febrero.",
+    "portada": "san-valentin/conejitos-tqm-1"
+  },
+  {
+    "id": "tejidos",
+    "nombre": "Tejidos",
+    "evento": null,
+    "cuando": "Todo el año",
+    "fecha": null,
+    "anticipacion": 0,
+    "descripcion": "Amigurumis tejidos a crochet y muñecas de tela.",
+    "portada": "tejidos/conejitos-tejidos-1"
+  },
+  {
+    "id": "halloween-muertos",
+    "nombre": "Halloween y Día de Muertos",
+    "evento": "el Día de Muertos",
+    "cuando": "Octubre y noviembre",
+    "fecha": "11-02",
+    "anticipacion": 50,
+    "descripcion": "Catrinas, calaveritas, brujitas y dulceros para la ofrenda y la noche de brujas.",
+    "portada": "halloween-muertos/catrina-iluminada-1"
+  },
+  {
+    "id": "otros",
+    "nombre": "Otros",
+    "evento": null,
+    "cuando": "Todo el año",
+    "fecha": null,
+    "anticipacion": 0,
+    "descripcion": "Fiestas infantiles, XV años, Día de las Madres, Día del Maestro, fiestas patrias y más.",
+    "portada": "otros/zorrito-del-bosque-1"
+  }
+]

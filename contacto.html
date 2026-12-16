@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es-MX" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://cdn.jsdelivr.net; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <title>Contacto | Rox Bazart</title>
+    <meta name="description" content="Contacta a Rox Bazart por WhatsApp, Instagram o Pinterest para preguntar por disponibilidad, precios y pedidos especiales.">
+    <meta name="theme-color" content="#FDDEEB">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Rox Bazart">
+    <meta property="og:title" content="Contacto | Rox Bazart">
+    <meta property="og:description" content="Pregunta por disponibilidad, precios o un pedido especial.">
+    <meta property="og:url" content="https://bazart-web.github.io/contacto.html">
+    <meta property="og:image" content="https://bazart-web.github.io/assets/img/marca/og-rox-bazart.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script src="assets/js/tema.js"></script>
+    <link rel="icon" href="assets/img/marca/favicon-64.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/marca/apple-touch-icon.png">
+    <link rel="preload" href="assets/fonts/corben-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body data-pagina="contacto">
+
+    <a href="#contenido" class="salto-contenido">Saltar al contenido</a>
+    <header id="encabezado"></header>
+    <noscript><p class="aviso-noscript">Esta página usa JavaScript para el menú y Mi lista.</p></noscript>
+
+    <main id="contenido">
+      <section class="cabecera feston" aria-labelledby="titulo_pagina">
+        <div class="contenedor">
+          <h1 id="titulo_pagina">Contacto</h1>
+          <p class="cabecera-texto">Pregunta por disponibilidad, precios o un pedido especial. La forma más rápida es WhatsApp.</p>
+        </div>
+      </section>
+
+      <section class="seccion">
+        <div class="contenedor contacto-grid">
+          <!-- Invitacion -->
+          <div class="contacto-invitacion">
+            <h2>¿Tienes una fecha especial?</h2>
+            <p>Cuéntale a Rox Bazart para qué celebración es, cuántas piezas necesitas y para qué día. Varias piezas se pueden personalizar con nombres y colores.</p>
+            <a class="boton boton-whats" href="https://wa.me/5215548904459" data-enlace="whatsapp" target="_blank" rel="noopener noreferrer">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#whatsapp"></use></svg>
+              Escribir por WhatsApp<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+            </a>
+          </div>
+
+          <!-- Medios de contacto: los datos vienen de CONFIG en main.js -->
+          <ul class="canales" aria-label="Medios de contacto">
+            <li class="canal">
+              <span class="canal-icono" aria-hidden="true"><svg class="icono" focusable="false"><use href="assets/img/iconos.svg#whatsapp"></use></svg></span>
+              <h3>WhatsApp</h3>
+              <a class="canal-valor" href="https://wa.me/5215548904459" data-enlace="whatsapp" target="_blank" rel="noopener noreferrer"><span data-texto="whatsapp">+52 1 55 4890 4459</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+              <button type="button" class="boton-copiar" data-copiar-config="whatsapp" data-copiar="+52 1 55 4890 4459">
+                <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#copiar"></use></svg>
+                <span class="texto" aria-live="polite">Copiar</span><span class="visually-hidden"> el número</span>
+              </button>
+            </li>
+            <li class="canal">
+              <span class="canal-icono" aria-hidden="true"><svg class="icono" focusable="false"><use href="assets/img/iconos.svg#instagram"></use></svg></span>
+              <h3>Instagram</h3>
+              <a class="canal-valor" href="https://www.instagram.com/roxizg7/" data-enlace="instagram" target="_blank" rel="noopener noreferrer"><span data-texto="instagram">@roxizg7</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+            </li>
+            <li class="canal">
+              <span class="canal-icono" aria-hidden="true"><svg class="icono" focusable="false"><use href="assets/img/iconos.svg#pinterest"></use></svg></span>
+              <h3>Pinterest</h3>
+              <a class="canal-valor" href="https://mx.pinterest.com/roxvani/mi-rox/" data-enlace="pinterest" target="_blank" rel="noopener noreferrer"><span data-texto="pinterest">Tablero Mi Rox</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+            </li>
+            <!-- solo aparece si CONFIG.correo tiene un correo -->
+            <li class="canal" data-solo-con-correo>
+              <span class="canal-icono" aria-hidden="true"><svg class="icono" focusable="false"><use href="assets/img/iconos.svg#sobre"></use></svg></span>
+              <h3>Correo</h3>
+              <a class="canal-valor" href="#" data-enlace="correo"><span data-texto="correo">correo</span></a>
+              <button type="button" class="boton-copiar" data-copiar-config="correo">
+                <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#copiar"></use></svg>
+                <span class="texto" aria-live="polite">Copiar</span><span class="visually-hidden"> el correo</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contenedor">
+          <div class="cinta">
+            <p>¿Ya armaste tu lista? Envíala desde Mi lista con un solo toque.</p>
+            <div class="acciones">
+              <button type="button" class="boton boton-principal" data-abrir-lista>Ver mi lista</button>
+              <a class="boton boton-secundario" href="catalogo.html">Ver catálogo</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="pie"></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

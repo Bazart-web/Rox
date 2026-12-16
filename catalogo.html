@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es-MX" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://cdn.jsdelivr.net; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <title>Catálogo | Rox Bazart</title>
+    <meta name="description" content="Catálogo de Rox Bazart por temporada: Navidad, Thanksgiving, Memory, San Valentín, Tejidos, Halloween y Día de Muertos y más. Agrega piezas a tu lista y pregunta por WhatsApp.">
+    <meta name="theme-color" content="#FDDEEB">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Rox Bazart">
+    <meta property="og:title" content="Catálogo | Rox Bazart">
+    <meta property="og:description" content="Manualidades hechas a mano para cada fiesta del año.">
+    <meta property="og:url" content="https://bazart-web.github.io/catalogo.html">
+    <meta property="og:image" content="https://bazart-web.github.io/assets/img/marca/og-rox-bazart.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script src="assets/js/tema.js"></script>
+    <link rel="icon" href="assets/img/marca/favicon-64.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/marca/apple-touch-icon.png">
+    <link rel="preload" href="assets/fonts/corben-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body data-pagina="catalogo">
+
+    <a href="#contenido" class="salto-contenido">Saltar al contenido</a>
+    <header id="encabezado"></header>
+    <noscript><p class="aviso-noscript">El catálogo necesita JavaScript. También puedes escribir por WhatsApp al +52 1 55 4890 4459.</p></noscript>
+
+    <main id="contenido">
+      <section class="cabecera feston" aria-labelledby="titulo_pagina">
+        <div class="contenedor">
+          <h1 id="titulo_pagina">Catálogo</h1>
+          <p class="cabecera-texto">Todas las piezas de Rox Bazart por temporada. Toca una para verla completa, o agrégala a tu lista con <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#mas"></use></svg><span class="visually-hidden">el botón de agregar</span>.</p>
+        </div>
+      </section>
+
+      <section class="seccion seccion-catalogo" aria-labelledby="piezas_titulo">
+        <div class="contenedor">
+          <h2 class="visually-hidden" id="piezas_titulo">Piezas</h2>
+
+          <!-- Filtros por temporada (los dibuja catalogo.js con data/categorias.json) y buscador -->
+          <div class="barra-filtros">
+            <div class="filtros" id="filtros_temporada" role="group" aria-label="Filtrar por temporada"></div>
+            <form class="buscador" id="buscador" role="search">
+              <label for="buscar_piezas" class="visually-hidden">Buscar en el catálogo</label>
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#buscar"></use></svg>
+              <input type="search" id="buscar_piezas" placeholder="Buscar: corona, catrina, osito..." autocomplete="off" maxlength="60">
+            </form>
+          </div>
+          <p class="conteo" id="conteo_piezas" aria-live="polite"></p>
+
+          <!-- Piezas (data/productos.json), de 24 en 24 -->
+          <ul class="rejilla" id="rejilla_piezas" aria-busy="true">
+            <li class="cargando">Cargando piezas...</li>
+          </ul>
+          <div class="ver-mas">
+            <button type="button" class="boton boton-secundario" id="ver_mas" hidden>Ver más piezas</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Detalle de cada pieza (lo llena catalogo.js) -->
+    <div class="modal fade" id="modal_pieza" tabindex="-1" aria-labelledby="modal_pieza_titulo" aria-hidden="true">
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable modal-fullscreen-md-down">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title" id="modal_pieza_titulo">Pieza</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body" id="modal_pieza_cuerpo"></div>
+        </div>
+      </div>
+    </div>
+
+    <footer id="pie"></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/catalogo.js"></script>
+  </body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es-MX" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://cdn.jsdelivr.net; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <title>Rox Bazart | Manualidades hechas a mano para cada fiesta</title>
+    <meta name="description" content="Rox Bazart: manualidades hechas a mano para Navidad, Día de Muertos, Halloween, San Valentín, Thanksgiving y fiestas. Arma tu lista y pregunta por WhatsApp.">
+    <meta name="theme-color" content="#FDDEEB">
+
+    <!-- Vista previa al compartir el enlace (WhatsApp, Facebook); la imagen necesita la direccion completa del sitio -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Rox Bazart">
+    <meta property="og:title" content="Rox Bazart | Manualidades hechas a mano">
+    <meta property="og:description" content="Coronas, muñecas de goma eva, amigurumis, osos de recuerdo y dulces decorados para cada fiesta del año.">
+    <meta property="og:url" content="https://bazart-web.github.io/">
+    <meta property="og:image" content="https://bazart-web.github.io/assets/img/marca/og-rox-bazart.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Tema claro/oscuro: se aplica antes de pintar la pagina -->
+    <script src="assets/js/tema.js"></script>
+
+    <link rel="icon" href="assets/img/marca/favicon-64.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/marca/apple-touch-icon.png">
+    <link rel="preload" href="assets/fonts/corben-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+
+    <!-- Bootstrap (el mismo de mi portafolio) y estilos del sitio -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body data-pagina="inicio">
+
+    <a href="#contenido" class="salto-contenido">Saltar al contenido</a>
+
+    <!-- Barra de navegacion (la dibuja main.js) -->
+    <header id="encabezado"></header>
+    <noscript><p class="aviso-noscript">Esta página usa JavaScript para el menú, el catálogo y Mi lista. También puedes escribir por WhatsApp al +52 1 55 4890 4459.</p></noscript>
+
+    <main id="contenido">
+
+      <!-- Portada -->
+      <section class="portada feston" aria-labelledby="portada_titulo">
+        <div class="contenedor portada-grid">
+          <div class="portada-texto">
+            <h1 class="portada-marca" id="portada_titulo"><span>Rox</span> <span>Bazart</span></h1>
+            <p class="portada-lema">Manualidades hechas a mano para cada fiesta del año.</p>
+            <p class="portada-detalle">Coronas, muñecas de goma eva, amigurumis tejidos, osos de recuerdo y dulces decorados, de Navidad a Día de Muertos.</p>
+            <div class="acciones">
+              <a class="boton boton-principal" href="catalogo.html">Ver catálogo</a>
+              <a class="boton boton-whats" href="https://wa.me/5215548904459" data-enlace="whatsapp" target="_blank" rel="noopener noreferrer">
+                <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#whatsapp"></use></svg>
+                Escribir por WhatsApp<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+              </a>
+            </div>
+          </div>
+          <!-- Ilustracion del logo: para cambiarla, reemplaza assets/img/marca/rox-ilustracion.webp (cuadrada, fondo transparente) -->
+          <figure class="portada-figura">
+            <img src="assets/img/marca/rox-ilustracion.webp" width="880" height="880" fetchpriority="high" decoding="async"
+                 alt="Ilustración de Rox Bazart: una niña con gorro de Santa rodeada de pistola de silicón, tijeras, pinturas y hojas de goma eva, dentro de una corona de pino">
+          </figure>
+        </div>
+      </section>
+
+      <!-- Temporada actual: cambia sola con la fecha (inicio.js y data/categorias.json) -->
+      <section class="seccion" aria-labelledby="temporada_titulo">
+        <div class="contenedor">
+          <div class="cabeza-seccion">
+            <div>
+              <h2 id="temporada_titulo">Temporada</h2>
+              <p class="cabeza-texto" id="temporada_texto"></p>
+            </div>
+            <a class="enlace-fuerte" id="temporada_enlace" href="catalogo.html">Ver todo el catálogo</a>
+          </div>
+          <ul class="tira" id="temporada_tira" aria-busy="true">
+            <li class="cargando">Cargando piezas...</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Temporadas del ano -->
+      <section class="seccion" aria-labelledby="temporadas_titulo">
+        <div class="contenedor">
+          <h2 id="temporadas_titulo">Temporadas</h2>
+          <p class="cabeza-texto">Cada fiesta tiene su colección, en el orden en que llegan.</p>
+          <ul class="temporadas" id="temporadas_fecha"></ul>
+          <h3 class="subtitulo-temporadas">Todo el año</h3>
+          <ul class="temporadas temporadas-anio" id="temporadas_anio"></ul>
+        </div>
+      </section>
+
+      <!-- Como pedir -->
+      <section class="seccion pasos-seccion" aria-labelledby="pasos_titulo">
+        <div class="contenedor pasos-grid">
+          <div>
+            <h2 id="pasos_titulo">Cómo pedir</h2>
+            <p class="cabeza-texto">Sin registrarte ni pagar en línea.</p>
+            <button type="button" class="boton boton-secundario" data-abrir-lista>Ver mi lista</button>
+          </div>
+          <ol class="pasos">
+            <li>
+              <h3>Arma tu lista</h3>
+              <p>Toca <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#mas"></use></svg><span class="visually-hidden">el botón de agregar</span> en las piezas que te gusten. La lista se guarda en este dispositivo.</p>
+            </li>
+            <li>
+              <h3>Envíala por WhatsApp</h3>
+              <p>El mensaje se escribe solo, con cada pieza y su cantidad. Tú solo lo envías.</p>
+            </li>
+            <li>
+              <h3>Acuerden los detalles</h3>
+              <p>Rox Bazart te confirma disponibilidad, precio, colores y fecha de entrega.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Redes sociales (las direcciones vienen de CONFIG en main.js) -->
+      <section class="seccion" aria-labelledby="redes_titulo">
+        <div class="contenedor redes-caja">
+          <div>
+            <h2 id="redes_titulo">Más trabajos en sus redes</h2>
+            <p>Sigue a Rox Bazart en Instagram y Pinterest para ver piezas nuevas e ideas para tu próxima fiesta.</p>
+          </div>
+          <div class="redes-enlaces">
+            <a class="boton boton-secundario" href="https://www.instagram.com/roxizg7/" data-enlace="instagram" target="_blank" rel="noopener noreferrer">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#instagram"></use></svg>
+              <span data-texto="instagram">@roxizg7</span><span class="visually-hidden"> en Instagram (se abre en una pestaña nueva)</span>
+            </a>
+            <a class="boton boton-secundario" href="https://mx.pinterest.com/roxvani/mi-rox/" data-enlace="pinterest" target="_blank" rel="noopener noreferrer">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/img/iconos.svg#pinterest"></use></svg>
+              <span data-texto="pinterest">Tablero Mi Rox</span><span class="visually-hidden"> en Pinterest (se abre en una pestaña nueva)</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de pagina (lo dibuja main.js) -->
+    <footer id="pie"></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/inicio.js"></script>
+  </body>
+</html>
