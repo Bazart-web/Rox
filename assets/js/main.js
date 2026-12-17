@@ -96,7 +96,7 @@ function tarjetaPieza(datos, p, tamanos){
       <a class="pieza-foto" href="${url}" data-pieza="${esc(p.id)}" tabindex="-1" aria-hidden="true">${imagenPieza(p.fotos[0], '', datos.fotos, tamanos)}${p.fotos.length > 1 ? `<span class="pieza-fotos">${p.fotos.length} fotos</span>` : ''}</a>
       ${boton}
       <h3 class="pieza-nombre"><a href="${url}" data-pieza="${esc(p.id)}">${esc(p.nombre)}</a></h3>
-      <p class="pieza-categoria">${esc(nombreCategoria(datos, p.categorias[0]))}</p>
+      <p class="pieza-categoria">${p.personalizado ? 'Para cualquier temporada' : esc(nombreCategoria(datos, p.categorias[0]))}</p>
       ${typeof p.precio === 'number' && p.precio > 0 ? `<p class="pieza-precio">${esc(formatoPrecio.format(p.precio))}</p>` : ''}
     </li>`;
 }
@@ -167,9 +167,9 @@ function enlacePieza(id){
   return new URL('catalogo.html#' + encodeURIComponent(id), location.href).href;
 }
 
-function lineaPieza(datos, p, cantidad){
-  const precio = typeof p.precio === 'number' && p.precio > 0 ? ' - ' + formatoPrecio.format(p.precio) + ' c/u' : '';
-  return `• ${cantidad} × ${p.nombre} (${nombreCategoria(datos, p.categorias[0])})${precio}\n  ${enlacePieza(p.id)}`;
+function mensajePieza(datos, p){
+  if(p.personalizado) return '¡Hola! Vi la página de Rox Bazart y quiero hacer un pedido personalizado. Mi idea es: ';
+  return `¡Hola! Vi esta pieza en la página de Rox Bazart y quiero saber si está disponible:\n\n${lineaPieza(datos, p, 1)}\n\n¿Me compartes el precio y el tiempo de entrega?`;
 }
 
 function mensajePieza(datos, p){
