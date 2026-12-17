@@ -712,6 +712,11 @@ img {
     animation: asentar 0.9s var(--curva) 0.1s both;
 }
 
+/* en modo oscuro el logo va en dorado, como la marca de agua de las fotos */
+:root[data-bs-theme="dark"] .portada-logo {
+    background: linear-gradient(135deg, #F3DDA4 0%, #D9B26F 35%, #B8873F 65%, #E9CB8B 100%);
+}
+
 
 /* ---------- tarjetas de piezas ---------- */
 .pieza {
