@@ -67,6 +67,20 @@
     "fecha": null,
     "anticipacion": 0,
     "descripcion": "Fiestas infantiles, XV años, Día de las Madres, Día del Maestro, fiestas patrias y más.",
-    "portada": "otros/zorrito-del-bosque-1"
+    "portada": "otros/zorrito-del-bosque-1",
+    "primero": [
+      "pedido-personalizado"
+    ]
+  },
+  {
+    "id": "personalizado",
+    "nombre": "Personalizado",
+    "evento": null,
+    "cuando": "Todo el año",
+    "fecha": null,
+    "anticipacion": 0,
+    "inicio": false,
+    "descripcion": "Piezas hechas a tu medida: cuéntale a Rox Bazart tu idea.",
+    "portada": "otros/pedido-personalizado-1"
   }
 ]
