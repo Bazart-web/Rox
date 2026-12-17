@@ -1,0 +1,2663 @@
+[
+  {
+    "id": "arbolito-nochebuena",
+    "nombre": "Arbolito navideño con nochebuena",
+    "descripcion": "Arbolito de pino con nochebuena de terciopelo, moños de copos de nieve, esferas, frutos rojos y dulces decorativos.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/arbolito-nochebuena-1",
+      "navidad/arbolito-nochebuena-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "arbolito-jengibre-delantal",
+    "nombre": "Arbolito con muñequita de jengibre y delantal",
+    "descripcion": "Arbolito de pino con muñequita de jengibre de vestido rojo y delantal, frutos rojos, copos de nieve y dulces de remolino.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/arbolito-jengibre-delantal-1",
+      "navidad/arbolito-jengibre-delantal-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "corona-puerta-luces",
+    "nombre": "Corona de puerta con luces y personajes",
+    "descripcion": "Corona de pino con luces, estrellas doradas, dulces de remolino y personajes rosas.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/corona-puerta-luces-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "corona-osito-santa",
+    "nombre": "Corona de osito con gorro de Santa",
+    "descripcion": "Corona de bejuco con osito, moño de terciopelo rojo, pino y frutos rojos.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/corona-osito-santa-1",
+      "navidad/corona-osito-santa-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "munequitas-jengibre-sentadas",
+    "nombre": "Muñequitas de jengibre sentadas",
+    "descripcion": "Muñequitas de goma eva con moño rojo, falda de bastones de caramelo y paleta de remolino.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/munequitas-jengibre-sentadas-1",
+      "navidad/munequitas-jengibre-sentadas-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "arbolito-munequita-jengibre",
+    "nombre": "Arbolito con muñequita de jengibre",
+    "descripcion": "Arbolito con luces, moños a rayas, dulces y muñequita con letrero de Feliz Navidad.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/arbolito-munequita-jengibre-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "duendes-navidenos",
+    "nombre": "Duendes navideños",
+    "descripcion": "Par de duendes con gorro verde, cabello de peluche y piernas largas para sentarlos en una repisa.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/duendes-navidenos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "arreglo-rosas-navidad",
+    "nombre": "Arreglo de rosas navideño",
+    "descripcion": "Rosas rojas, pino nevado, piñas doradas y esferas en una caja acolchada negra.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/arreglo-rosas-navidad-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "paletas-chocolate-muneco-nieve",
+    "nombre": "Paletas de chocolate de muñeco de nieve",
+    "descripcion": "Paletas de chocolate decoradas con muñecos de nieve de gorro y orejeras.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/paletas-chocolate-muneco-nieve-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "paletas-chocolate-santa",
+    "nombre": "Paletas de chocolate de Santa y Mamá Noel",
+    "descripcion": "Paletas de chocolate decoradas con Santa Claus y Mamá Noel.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/paletas-chocolate-santa-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "paletas-redondas-chocolate",
+    "nombre": "Paletas redondas de chocolate",
+    "descripcion": "Paletas de chocolate con muñecos de nieve, renos, Santa, galletas de jengibre y Nacimiento, en bolsita con moño.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/paletas-redondas-chocolate-1",
+      "navidad/paletas-redondas-chocolate-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "casitas-chocolate-feliz-navidad",
+    "nombre": "Casitas de chocolate de Feliz Navidad",
+    "descripcion": "Casitas de chocolate decoradas, en bolsita con etiqueta de Feliz Navidad.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/casitas-chocolate-feliz-navidad-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "ositos-chocolate-feliz-navidad",
+    "nombre": "Ositos de chocolate de Feliz Navidad",
+    "descripcion": "Ositos y muñecos de nieve de chocolate decorados, en bolsita con etiqueta navideña.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/ositos-chocolate-feliz-navidad-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "corona-jengibre-munequitas",
+    "nombre": "Corona de jengibre con muñequitas",
+    "descripcion": "Corona de pino con donas, galletas y tres muñequitas de jengibre de tela.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/corona-jengibre-munequitas-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "corona-osito-donas",
+    "nombre": "Corona de osito con donas",
+    "descripcion": "Corona de pino con osito de gorro rojo, donas y galletas de goma eva.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/corona-osito-donas-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "corona-muneco-nieve",
+    "nombre": "Corona de muñeco de nieve",
+    "descripcion": "Corona de pino con muñeco de nieve, copos y letrero de Feliz Navidad.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/corona-muneco-nieve-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "corona-muneco-nieve-copos",
+    "nombre": "Corona de muñeco de nieve con copos",
+    "descripcion": "Corona de pino con muñeco de nieve, moños rojos y copos blancos.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/corona-muneco-nieve-copos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "corona-posada-mexicana",
+    "nombre": "Corona de posada mexicana",
+    "descripcion": "Corona de pino con piñata, burrito, niños de posada y dulces mexicanos.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/corona-posada-mexicana-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "cascanueces-dulceros",
+    "nombre": "Cascanueces dulceros",
+    "descripcion": "Soldados cascanueces de goma eva sobre tambores dulceros.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/cascanueces-dulceros-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "gnomos-navidenos",
+    "nombre": "Gnomos navideños",
+    "descripcion": "Gnomos de gorro a cuadros con barba blanca y letrero de Merry Christmas.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/gnomos-navidenos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "munequitas-jengibre-vestido",
+    "nombre": "Muñequitas de jengibre de vestido",
+    "descripcion": "Muñequitas de jengibre con moño rojo y vestido navideño.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/munequitas-jengibre-vestido-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneca-jengibre-tela",
+    "nombre": "Muñeca de jengibre de vestido rojo",
+    "descripcion": "Muñeca de jengibre de tela con vestido rojo y delantal.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/muneca-jengibre-tela-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "galletita-jengibre-regalo",
+    "nombre": "Galletita de jengibre con regalo",
+    "descripcion": "Muñequita de jengibre de goma eva sentada sobre una caja de regalo.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/galletita-jengibre-regalo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "ventana-galletas-jengibre",
+    "nombre": "Ventana de galletas de jengibre",
+    "descripcion": "Escena de ventana con galletas de jengibre y dulces, con puertas que abren.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/ventana-galletas-jengibre-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "santa-de-tela",
+    "nombre": "Santa de tela",
+    "descripcion": "Santa Claus de tela con barba de peluche y pantalón de cuadros.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/santa-de-tela-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneco-nieve-sonriente",
+    "nombre": "Muñeco de nieve sonriente",
+    "descripcion": "Muñeco de nieve de goma eva con nariz de zanahoria y brazos de ramita.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/muneco-nieve-sonriente-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "angel-navideno",
+    "nombre": "Ángel navideño de vestido blanco",
+    "descripcion": "Muñeca ángel con alas, corona de flores y vestido largo de tul.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/angel-navideno-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneca-reno-navidenos",
+    "nombre": "Muñeca y reno navideños",
+    "descripcion": "Muñeca de goma eva con reno y adornos navideños.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/muneca-reno-navidenos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "adornos-goma-eva",
+    "nombre": "Adornos navideños de goma eva",
+    "descripcion": "Angelitos, ovejita, duende y osito para colgar en el árbol.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/adornos-goma-eva-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "figuras-navidenas",
+    "nombre": "Figuras navideñas de goma eva",
+    "descripcion": "Santa, duendes, pingüino, reno, cerdita y galleta de jengibre.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/figuras-navidenas-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "imanes-navidenos",
+    "nombre": "Imanes navideños",
+    "descripcion": "Imanes de osos, ángeles, duendes y pingüino para el refrigerador.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/imanes-navidenos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "mini-figuras-navidenas",
+    "nombre": "Mini figuras navideñas",
+    "descripcion": "Cupcakes, casitas de jengibre, búhos y dulces en miniatura.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/mini-figuras-navidenas-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "munecos-nieve-cono",
+    "nombre": "Muñecos de nieve en cono",
+    "descripcion": "Muñecos de nieve de sombrero azul sobre cono de galleta.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/munecos-nieve-cono-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "trineos-santa-reno",
+    "nombre": "Trineos de Santa y reno",
+    "descripcion": "Trineos azules con Santa, reno y arbolito.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/trineos-santa-reno-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "esferas-galleta-jengibre",
+    "nombre": "Esferas de galleta de jengibre",
+    "descripcion": "Adornos de casita de jengibre para el árbol.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/esferas-galleta-jengibre-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "letrero-bano-santa",
+    "nombre": "Letrero Baño de Santa",
+    "descripcion": "Letrero navideño para el baño con Santa en la tina.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/letrero-bano-santa-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "arbol-madera-joy-love-peace",
+    "nombre": "Árbol de madera Joy, Love, Peace",
+    "descripcion": "Árbol de madera con letras y moño navideño.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/arbol-madera-joy-love-peace-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "arreglo-navideno-luna",
+    "nombre": "Arreglo navideño de luna",
+    "descripcion": "Media luna con nochebuena dorada, frutos rojos y pajarito.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/arreglo-navideno-luna-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "marco-navideno-esferas",
+    "nombre": "Marco navideño con esferas",
+    "descripcion": "Marco de madera con moño dorado, esferas y letrero de Merry Christmas.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/marco-navideno-esferas-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "renos-media-luna",
+    "nombre": "Renos en media luna",
+    "descripcion": "Renitos blancos sobre bases de media luna con relleno rojo.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/renos-media-luna-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "arboles-madera-esferas",
+    "nombre": "Árboles de madera con esferas",
+    "descripcion": "Árboles calados de madera con Nacimiento, esferas y luces.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/arboles-madera-esferas-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "centro-mesa-bastones",
+    "nombre": "Centro de mesa de bastones",
+    "descripcion": "Arreglo de bastones de caramelo, paletas de remolino y nochebuena.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/centro-mesa-bastones-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "arbolito-ho-ho-ho",
+    "nombre": "Arbolito con moño Ho Ho Ho",
+    "descripcion": "Arbolito negro con puntos de colores y moño navideño.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/arbolito-ho-ho-ho-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "plumas-esfera-nieve",
+    "nombre": "Plumas con esfera de nieve",
+    "descripcion": "Plumas decoradas con una mini esfera de nieve navideña.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/plumas-esfera-nieve-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "plumas-navidenas",
+    "nombre": "Plumas navideñas con figuras",
+    "descripcion": "Plumas con duendes, renos, muñecos de nieve y galletas de jengibre.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/plumas-navidenas-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "esferas-navidenas-figuras",
+    "nombre": "Esferas navideñas con figuras",
+    "descripcion": "Esferas transparentes con arbolito, Santa y galletas de jengibre.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/esferas-navidenas-figuras-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "cajitas-sweet-things",
+    "nombre": "Cajitas Sweet Things con esfera",
+    "descripcion": "Cajitas de regalo con esfera rellena de dulces.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/cajitas-sweet-things-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "frascos-regalo-navidenos",
+    "nombre": "Frascos de regalo navideños",
+    "descripcion": "Frascos con dulces, moños de Ho Ho Ho y Santa de goma eva.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/frascos-regalo-navidenos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "bolsa-regalo-frasco",
+    "nombre": "Bolsa de regalo con frasco de dulces",
+    "descripcion": "Bolsa verde con frasco, moños y etiqueta de reno.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/bolsa-regalo-frasco-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "esferas-regalo-mono",
+    "nombre": "Esferas de regalo con moño",
+    "descripcion": "Esferas con dulces envueltas en celofán, con moño y tarjeta.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/esferas-regalo-mono-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "esferas-dulceras-arbol-santa",
+    "nombre": "Esferas dulceras con árbol y Santa",
+    "descripcion": "Esferas con dulces, piñas, moños de cuadros y figuras navideñas.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/esferas-dulceras-arbol-santa-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "arreglo-dulces-galleta",
+    "nombre": "Arreglo de dulces con galleta",
+    "descripcion": "Arreglo con galleta de jengibre, globos de estrella y dulces.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/arreglo-dulces-galleta-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "arreglo-dulces-paleta",
+    "nombre": "Arreglo de dulces con paleta",
+    "descripcion": "Arreglo con paleta de remolino, globos y moños navideños.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/arreglo-dulces-paleta-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "colgante-ho-ho-ho",
+    "nombre": "Colgante Ho Ho Ho de postres",
+    "descripcion": "Letrero colgante con helados, pastelitos y galleta de jengibre.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/colgante-ho-ho-ho-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "relojitos-dulceros",
+    "nombre": "Relojitos dulceros",
+    "descripcion": "Dulceros en forma de reloj con carita y ventana para dulces.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/relojitos-dulceros-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "dulceros-galleta-jengibre",
+    "nombre": "Dulceros de galleta de jengibre",
+    "descripcion": "Galletas de jengibre de goma eva con moño de cuadros y estrellas.",
+    "categorias": [
+      "navidad"
+    ],
+    "fotos": [
+      "navidad/dulceros-galleta-jengibre-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "centro-mesa-pavo",
+    "nombre": "Centro de mesa de pavo",
+    "descripcion": "Pavo sobre canasta otoñal con girasoles, piñas y letrero de Agradece.",
+    "categorias": [
+      "thanksgiving"
+    ],
+    "fotos": [
+      "thanksgiving/centro-mesa-pavo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "pavo-goma-eva",
+    "nombre": "Pavo de goma eva",
+    "descripcion": "Pavo con plumas de tela a cuadros, corazón y girasol.",
+    "categorias": [
+      "thanksgiving"
+    ],
+    "fotos": [
+      "thanksgiving/pavo-goma-eva-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "osito-recuerdo-camisa-blanca",
+    "nombre": "Osito de recuerdo de camisa blanca",
+    "descripcion": "Oso hecho con una camisa, con corazón cosido en la pata.",
+    "categorias": [
+      "memory"
+    ],
+    "fotos": [
+      "memory/osito-recuerdo-camisa-blanca-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "ositos-recuerdo-camisa-azul",
+    "nombre": "Ositos de recuerdo de camisa azul",
+    "descripcion": "Par de ositos hechos con camisas de cuadros.",
+    "categorias": [
+      "memory"
+    ],
+    "fotos": [
+      "memory/ositos-recuerdo-camisa-azul-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "perrito-osito-recuerdo",
+    "nombre": "Perrito y osito de recuerdo",
+    "descripcion": "Hechos con camisas de rayas y de cuadros.",
+    "categorias": [
+      "memory"
+    ],
+    "fotos": [
+      "memory/perrito-osito-recuerdo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "osito-perrito-recuerdo-colores",
+    "nombre": "Osito y perrito de recuerdo de colores",
+    "descripcion": "Hechos con camisas de cuadros, con parches de corazón.",
+    "categorias": [
+      "memory"
+    ],
+    "fotos": [
+      "memory/osito-perrito-recuerdo-colores-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "familia-ositos-recuerdo",
+    "nombre": "Familia de ositos de recuerdo",
+    "descripcion": "Ositos y perritos hechos con camisas de cuadros y de rayas.",
+    "categorias": [
+      "memory"
+    ],
+    "fotos": [
+      "memory/familia-ositos-recuerdo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "pulpo-recuerdo",
+    "nombre": "Pulpo de recuerdo",
+    "descripcion": "Pulpo de tela hecho con prendas estampadas.",
+    "categorias": [
+      "memory"
+    ],
+    "fotos": [
+      "memory/pulpo-recuerdo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "conejitos-tqm",
+    "nombre": "Conejitos TQM",
+    "descripcion": "Dulceros de conejito con letrero TQM y flores rosas.",
+    "categorias": [
+      "san-valentin"
+    ],
+    "fotos": [
+      "san-valentin/conejitos-tqm-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "paletas-osito-tqm",
+    "nombre": "Paletas de osito TQM y conejita",
+    "descripcion": "Paletas de goma eva con osito de corazón TQM y conejita de remolino.",
+    "categorias": [
+      "san-valentin"
+    ],
+    "fotos": [
+      "san-valentin/paletas-osito-tqm-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "osito-cartero-amor",
+    "nombre": "Osito cartero de amor",
+    "descripcion": "Osito gris con cartas de amor y corazón sobre una base.",
+    "categorias": [
+      "san-valentin"
+    ],
+    "fotos": [
+      "san-valentin/osito-cartero-amor-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "figura-azul-san-valentin",
+    "nombre": "Figura azul de San Valentín",
+    "descripcion": "Personaje azul de goma eva con corazón y letrero de Happy Valentine’s Day.",
+    "categorias": [
+      "san-valentin"
+    ],
+    "fotos": [
+      "san-valentin/figura-azul-san-valentin-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "rosa-encantada-cupula",
+    "nombre": "Rosa encantada en cúpula",
+    "descripcion": "Cúpula de cristal con rosa, luces y princesa de vestido amarillo.",
+    "categorias": [
+      "san-valentin",
+      "otros"
+    ],
+    "fotos": [
+      "san-valentin/rosa-encantada-cupula-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "conejitos-tejidos",
+    "nombre": "Conejitos tejidos",
+    "descripcion": "Amigurumis de conejita y conejito con ropa azul.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/conejitos-tejidos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "perritos-bulldog-tejidos",
+    "nombre": "Perritos bulldog tejidos",
+    "descripcion": "Amigurumis de bulldog en blanco, gris y café.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/perritos-bulldog-tejidos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "sonaja-zorrito-tejida",
+    "nombre": "Sonaja de zorrito tejida",
+    "descripcion": "Zorrito amigurumi para bebé, en caja de regalo.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/sonaja-zorrito-tejida-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "conejita-tejida-tutu",
+    "nombre": "Conejita tejida con tutú",
+    "descripcion": "Amigurumi de conejita con gorro, trenzas y falda de tul.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/conejita-tejida-tutu-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "aguacate-charro-tejido",
+    "nombre": "Aguacate charro tejido",
+    "descripcion": "Amigurumi de aguacate con sombrero y bigote.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/aguacate-charro-tejido-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "burrito-gris-tejido",
+    "nombre": "Burrito gris tejido",
+    "descripcion": "Amigurumi de burrito con cola de moño rosa.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/burrito-gris-tejido-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "caballito-mecedor-tejido",
+    "nombre": "Caballito mecedor tejido",
+    "descripcion": "Amigurumi de caballito sobre una base mecedora.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/caballito-mecedor-tejido-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "coatlicue-tejida",
+    "nombre": "Coatlicue tejida",
+    "descripcion": "Amigurumi inspirado en la diosa mexicana Coatlicue.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/coatlicue-tejida-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneca-mexicana-tejida",
+    "nombre": "Muñeca mexicana tejida",
+    "descripcion": "Amigurumi con corona de flores tejidas.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/muneca-mexicana-tejida-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneca-islena-tejida",
+    "nombre": "Muñeca isleña tejida con cerdito",
+    "descripcion": "Amigurumi de muñeca de cabello rizado con su cerdito.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/muneca-islena-tejida-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "mago-tejido",
+    "nombre": "Mago tejido",
+    "descripcion": "Amigurumi de mago con lentes, bufanda, espada y lechuza.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/mago-tejido-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "personaje-verde-tejido",
+    "nombre": "Personaje verde de orejas grandes",
+    "descripcion": "Amigurumi con abrigo morado y bufanda.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/personaje-verde-tejido-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "astronauta-tejido",
+    "nombre": "Astronauta tejido",
+    "descripcion": "Amigurumi de astronauta con traje verde y blanco.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/astronauta-tejido-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "nina-disfraz-monstruo-tejida",
+    "nombre": "Niña con disfraz de monstruo",
+    "descripcion": "Amigurumi de niña con gorro morado y su osito.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/nina-disfraz-monstruo-tejida-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "monstruos-tejidos",
+    "nombre": "Monstruos tejidos",
+    "descripcion": "Amigurumis de niña, monstruo morado y monstruo azul.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/monstruos-tejidos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "personaje-azul-tejido",
+    "nombre": "Personaje azul tejido",
+    "descripcion": "Amigurumi azul de orejas grandes con bufanda verde.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/personaje-azul-tejido-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "unicornio-rojo-tejido",
+    "nombre": "Unicornio rojo tejido",
+    "descripcion": "Amigurumi rojo con cuerno y bufanda.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/unicornio-rojo-tejido-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneca-tela-accesorios",
+    "nombre": "Muñeca de tela con accesorios",
+    "descripcion": "Muñeca de tela con moño, ropa de repuesto, pijama y casita.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/muneca-tela-accesorios-1",
+      "tejidos/muneca-tela-accesorios-2",
+      "tejidos/muneca-tela-accesorios-3"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneca-trapo-munequita",
+    "nombre": "Muñeca de trapo con muñequita",
+    "descripcion": "Muñeca de tela con vestido de cuadros y una muñequita en brazos.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/muneca-trapo-munequita-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneca-trapo-mama",
+    "nombre": "Muñeca de trapo para mamá",
+    "descripcion": "Muñeca de tela con vestido de cuadros, para el Día de las Madres.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/muneca-trapo-mama-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "osito-peluche-chaleco",
+    "nombre": "Osito de peluche con chaleco",
+    "descripcion": "Oso de felpa con gorra y chaleco de cuadros.",
+    "categorias": [
+      "tejidos"
+    ],
+    "fotos": [
+      "tejidos/osito-peluche-chaleco-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "catrina-iluminada",
+    "nombre": "Catrina iluminada",
+    "descripcion": "Catrina de vestido azul con luz, sombrero de flores y ofrenda.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/catrina-iluminada-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "catrina-con-ofrenda",
+    "nombre": "Catrina con ofrenda",
+    "descripcion": "Catrina de falda con calaveritas junto a su ofrenda.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/catrina-con-ofrenda-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "catrina-tejida",
+    "nombre": "Catrina tejida",
+    "descripcion": "Amigurumi de catrina con sombrero azul, vestido rojo y olanes.",
+    "categorias": [
+      "halloween-muertos",
+      "tejidos"
+    ],
+    "fotos": [
+      "halloween-muertos/catrina-tejida-1",
+      "halloween-muertos/catrina-tejida-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "catrina-vestido-morado",
+    "nombre": "Catrina de vestido morado",
+    "descripcion": "Catrina elegante con sombrero de plumas y alcatraces.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/catrina-vestido-morado-1",
+      "halloween-muertos/catrina-vestido-morado-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "catrina-vestido-lila",
+    "nombre": "Catrina de vestido lila",
+    "descripcion": "Catrina de goma eva con vestido de olanes, sentada en su base.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/catrina-vestido-lila-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "pareja-catrines",
+    "nombre": "Pareja de catrines",
+    "descripcion": "Catrina de vestido amarillo y catrín de sombrero de copa.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/pareja-catrines-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "catrin-catrina-elegantes",
+    "nombre": "Catrín y catrina elegantes",
+    "descripcion": "Catrín con bastón y catrina de vestido azul.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/catrin-catrina-elegantes-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "catrin-sombrero-copa",
+    "nombre": "Catrín de sombrero de copa",
+    "descripcion": "Catrín con bigote, bastón rojo y traje negro.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/catrin-sombrero-copa-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "catrinas-vestido-largo",
+    "nombre": "Catrinas de vestido largo",
+    "descripcion": "Catrinas con vestidos de colores, rebozo y flores.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/catrinas-vestido-largo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "catrina-calaveritas-escalera",
+    "nombre": "Catrina y calaveritas en escalera",
+    "descripcion": "Catrina con rebozo y calaveritas sentadas en una escalera.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/catrina-calaveritas-escalera-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "grupo-catrinas",
+    "nombre": "Grupo de catrinas",
+    "descripcion": "Catrinas y catrín con vestidos de satín.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/grupo-catrinas-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "catrinas-dulceras-negro",
+    "nombre": "Catrinas dulceras de negro",
+    "descripcion": "Catrinas de vestido negro con encaje y rosas.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/catrinas-dulceras-negro-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "calaverita-karateca",
+    "nombre": "Calaverita karateca",
+    "descripcion": "Calaverita con kimono blanco en pose de patada.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/calaverita-karateca-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "calaveras-sombrero-paja",
+    "nombre": "Calaveras de sombrero de paja",
+    "descripcion": "Calaveras con sombrero de paja, chaleco y su base.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/calaveras-sombrero-paja-1",
+      "halloween-muertos/calaveras-sombrero-paja-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "paletas-amaranto",
+    "nombre": "Paletitas de amaranto de calaverita",
+    "descripcion": "Paletas de amaranto con muñequitas de calavera y moño.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/paletas-amaranto-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "panes-muerto-decorativos",
+    "nombre": "Panes de muerto decorativos",
+    "descripcion": "Panes de muerto de goma eva con calaveritas para la ofrenda.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/panes-muerto-decorativos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "calaveras-dulceras-flores",
+    "nombre": "Calaveras dulceras con flores",
+    "descripcion": "Calaveras caladas amarillas con flores de colores.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/calaveras-dulceras-flores-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "lapida-dulcera",
+    "nombre": "Lápida dulcera",
+    "descripcion": "Caja en forma de lápida con vaso de dulces y fantasmita.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/lapida-dulcera-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "calavera-paletas-halloween",
+    "nombre": "Calavera con paletas de Halloween",
+    "descripcion": "Copa de calavera con paletas de calabaza y murciélago.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/calavera-paletas-halloween-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "gatitos-fantasma-halloween",
+    "nombre": "Gatitos y fantasma de Halloween",
+    "descripcion": "Gatitos con sombrero de bruja y fantasma de goma eva.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/gatitos-fantasma-halloween-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "brujitas-escoba-caldero",
+    "nombre": "Brujitas con escoba y caldero",
+    "descripcion": "Brujitas de cabello naranja con escoba y caldero.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/brujitas-escoba-caldero-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "bruja-cabello-rosa",
+    "nombre": "Bruja de cabello rosa",
+    "descripcion": "Bruja con vestido morado de tul y calabacita.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/bruja-cabello-rosa-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "brujita-cabello-rojo",
+    "nombre": "Brujita de cabello rojo",
+    "descripcion": "Brujita con sombrero negro y calabaza.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/brujita-cabello-rojo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "bruja-con-calabaza",
+    "nombre": "Bruja con calabaza",
+    "descripcion": "Brujita de cabello verde junto a una calabaza.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/bruja-con-calabaza-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "bruja-pintora-arcoiris",
+    "nombre": "Bruja pintora con arcoíris",
+    "descripcion": "Brujita con paleta de pintor, arcoíris y caldero.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/bruja-pintora-arcoiris-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneca-vestido-calabazas",
+    "nombre": "Muñeca de vestido de calabazas",
+    "descripcion": "Muñeca de cabello rizado con vestido estampado de calabazas.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/muneca-vestido-calabazas-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "espantapajaros-cuadros",
+    "nombre": "Espantapájaros de cuadros",
+    "descripcion": "Muñeco espantapájaros con camisa amarilla y cabello de estambre.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/espantapajaros-cuadros-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "espantapajaros-sombrero",
+    "nombre": "Espantapájaros con sombrero",
+    "descripcion": "Espantapájaros con trenzas, calabaza y girasol.",
+    "categorias": [
+      "halloween-muertos",
+      "thanksgiving"
+    ],
+    "fotos": [
+      "halloween-muertos/espantapajaros-sombrero-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "espantapajaros-otonal",
+    "nombre": "Espantapájaros otoñal",
+    "descripcion": "Espantapájaros dulcero con cuervito y sombrero de flores.",
+    "categorias": [
+      "halloween-muertos",
+      "thanksgiving"
+    ],
+    "fotos": [
+      "halloween-muertos/espantapajaros-otonal-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "corona-otonal-espantapajaros",
+    "nombre": "Corona otoñal de espantapájaros",
+    "descripcion": "Corona de follaje seco con carita de espantapájaros y girasol.",
+    "categorias": [
+      "halloween-muertos",
+      "thanksgiving"
+    ],
+    "fotos": [
+      "halloween-muertos/corona-otonal-espantapajaros-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "calabazas-monstruo-verde",
+    "nombre": "Calabazas de monstruo verde",
+    "descripcion": "Calabazas de tela con monstruo verde y listones.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/calabazas-monstruo-verde-1",
+      "halloween-muertos/calabazas-monstruo-verde-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "calabaza-dulcera-calaverita",
+    "nombre": "Calabaza dulcera con calaverita",
+    "descripcion": "Calabaza de tela con calaverita de sombrero.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/calabaza-dulcera-calaverita-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "gato-negro-puerta",
+    "nombre": "Gato negro para puerta",
+    "descripcion": "Gato de tela con moño de cuadros y hojas de otoño.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/gato-negro-puerta-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "toallero-calavera",
+    "nombre": "Toallero de calavera",
+    "descripcion": "Toallero de fieltro con carita de calavera.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/toallero-calavera-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "imanes-halloween",
+    "nombre": "Imanes de Halloween",
+    "descripcion": "Imanes de calabazas, monstruos, brujas y calaveritas.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/imanes-halloween-1",
+      "halloween-muertos/imanes-halloween-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "imanes-espantapajaros-halloween",
+    "nombre": "Imanes y espantapájaros de Halloween",
+    "descripcion": "Imanes de monstruos y espantapájaros sobre calabaza.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/imanes-espantapajaros-halloween-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "plumas-murcielago-lechuza",
+    "nombre": "Plumas de murciélago y lechuza",
+    "descripcion": "Plumas decoradas de goma eva para Halloween.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/plumas-murcielago-lechuza-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "pluma-monstruo-verde",
+    "nombre": "Pluma de monstruo verde",
+    "descripcion": "Pluma decorada con monstruo verde de goma eva.",
+    "categorias": [
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "halloween-muertos/pluma-monstruo-verde-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "payasos-tejidos-globo",
+    "nombre": "Payasos tejidos con globo",
+    "descripcion": "Amigurumis de payaso de terror con globo rojo.",
+    "categorias": [
+      "halloween-muertos",
+      "tejidos"
+    ],
+    "fotos": [
+      "halloween-muertos/payasos-tejidos-globo-1",
+      "halloween-muertos/payasos-tejidos-globo-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "zorrito-del-bosque",
+    "nombre": "Zorrito del bosque",
+    "descripcion": "Zorrito de goma eva con hongos sobre un tronco.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/zorrito-del-bosque-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": true
+  },
+  {
+    "id": "erizo-del-bosque",
+    "nombre": "Erizo del bosque",
+    "descripcion": "Erizo con pelaje de peluche, hongos y flores sobre un tronco.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/erizo-del-bosque-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "mapache-del-bosque",
+    "nombre": "Mapache del bosque",
+    "descripcion": "Mapache de goma eva con hongos y flores sobre un tronco.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/mapache-del-bosque-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "venadito-del-bosque",
+    "nombre": "Venadito del bosque",
+    "descripcion": "Venadito con corona de flores y hongos sobre un tronco.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/venadito-del-bosque-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "ardilla-del-bosque",
+    "nombre": "Ardilla del bosque",
+    "descripcion": "Ardilla con bellota y hongos sobre un tronco.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/ardilla-del-bosque-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "angelitos-goma-eva",
+    "nombre": "Angelitos de goma eva",
+    "descripcion": "Angelitos con aureola dorada y vestido rosa o blanco.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/angelitos-goma-eva-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "centros-mesa-angeles",
+    "nombre": "Centros de mesa con ángeles",
+    "descripcion": "Arreglos de flores con ángel de alambre y vela.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/centros-mesa-angeles-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "munecas-xv-anos",
+    "nombre": "Muñecas de XV años",
+    "descripcion": "Muñecas con vestido rojo de tul y torre Eiffel.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/munecas-xv-anos-1",
+      "otros/munecas-xv-anos-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "ramo-rosas-liston",
+    "nombre": "Ramo de rosas de listón",
+    "descripcion": "Bola de rosas de listón lila con luces, para XV años.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/ramo-rosas-liston-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "pastel-corazones",
+    "nombre": "Pastel de corazones",
+    "descripcion": "Pastel de goma eva con muñequita, corazones y tortuguita.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/pastel-corazones-1",
+      "otros/pastel-corazones-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "pastel-espacial-globos",
+    "nombre": "Pastel espacial con globos",
+    "descripcion": "Centro de mesa de pastel con globos de cumpleaños.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/pastel-espacial-globos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "pastel-perritos-rescatistas",
+    "nombre": "Pastel de perritos rescatistas",
+    "descripcion": "Pastel de goma eva de dos pisos con perritos.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/pastel-perritos-rescatistas-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "dulceros-carritos",
+    "nombre": "Dulceros de carritos",
+    "descripcion": "Bolsitas de dulces y figuras de autos para fiesta infantil.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/dulceros-carritos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "dinosaurios-recuerdo",
+    "nombre": "Dinosaurios de recuerdo",
+    "descripcion": "Dinosaurios verdes de goma eva para fiesta infantil.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/dinosaurios-recuerdo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "dulceros-unicornio",
+    "nombre": "Dulceros de unicornio",
+    "descripcion": "Cabezas de unicornio con melena de flores.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/dulceros-unicornio-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "cajitas-cupcake-animalitos",
+    "nombre": "Cajitas cupcake de animalitos",
+    "descripcion": "Cajas en forma de cupcake con osito y conejita.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/cajitas-cupcake-animalitos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "gallinitas-dulceras",
+    "nombre": "Gallinitas dulceras",
+    "descripcion": "Dulceros de gallina con encaje.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/gallinitas-dulceras-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "bolsa-dulcera-raton",
+    "nombre": "Bolsa dulcera de ratón",
+    "descripcion": "Bolsa de goma eva con carita de ratón para fiestas infantiles.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/bolsa-dulcera-raton-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "paletas-personajes-videojuego",
+    "nombre": "Paletas de personajes de videojuego",
+    "descripcion": "Figuras de goma eva en palito para centro de mesa.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/paletas-personajes-videojuego-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "plumas-personajes-amarillos",
+    "nombre": "Plumas de personajes amarillos",
+    "descripcion": "Plumas con figuras de goma eva sobre una base.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/plumas-personajes-amarillos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "perrito-sobre-casita",
+    "nombre": "Perrito sobre su casita",
+    "descripcion": "Figura de goma eva de perrito blanco sobre su casita roja.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/perrito-sobre-casita-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "robot-espacial",
+    "nombre": "Robot espacial",
+    "descripcion": "Robots azul con blanco de goma eva en tres tamaños.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/robot-espacial-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "camaleon-verde",
+    "nombre": "Camaleón verde",
+    "descripcion": "Figuras de camaleón de goma eva en tres poses.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/camaleon-verde-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "torre-princesa",
+    "nombre": "Torre de princesa",
+    "descripcion": "Torre con techo morado, trenza larga y flores, para centro de mesa.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/torre-princesa-1",
+      "otros/torre-princesa-2"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "hada-sobre-hongo",
+    "nombre": "Hada sobre hongo",
+    "descripcion": "Hada de goma eva con alas de alambre sentada en un hongo.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/hada-sobre-hongo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "hada-con-flor",
+    "nombre": "Hada con flor",
+    "descripcion": "Hada de goma eva con vestido de hojas y una rosa.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/hada-con-flor-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "princesa-vestido-amarillo",
+    "nombre": "Princesa de vestido amarillo",
+    "descripcion": "Muñeca de goma eva con vestido dorado de tela.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/princesa-vestido-amarillo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "vaquerita-goma-eva",
+    "nombre": "Vaquerita de goma eva",
+    "descripcion": "Muñeca vaquera con sombrero rojo y caballito de palo.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/vaquerita-goma-eva-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneca-mexicana-flores",
+    "nombre": "Muñeca mexicana con flores",
+    "descripcion": "Muñeca de goma eva con corona de flores y vestido floreado.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/muneca-mexicana-flores-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "maceta-muneca-mexicana",
+    "nombre": "Maceta con muñeca mexicana",
+    "descripcion": "Muñeca con flores sentada en una maceta de goma eva.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/maceta-muneca-mexicana-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "dulcero-muneca-mexicana",
+    "nombre": "Dulcero de muñeca mexicana",
+    "descripcion": "Muñeca de trenzas sobre una lata de colores.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/dulcero-muneca-mexicana-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "colgante-viva-mexico",
+    "nombre": "Colgante Viva México",
+    "descripcion": "Colgante de tres círculos con muñecas mexicanas y moño tricolor.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/colgante-viva-mexico-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "colgante-mexico-lindo",
+    "nombre": "Colgante México lindo",
+    "descripcion": "Colgante con letrero de México lindo y muñecas mexicanas.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/colgante-mexico-lindo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "centros-mesa-viva-mexico",
+    "nombre": "Centros de mesa Viva México",
+    "descripcion": "Nopales con charro, china poblana y rehiletes tricolor.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/centros-mesa-viva-mexico-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "destapador-viva-mexico",
+    "nombre": "Destapador Viva México",
+    "descripcion": "Cuadro de nopal charro con destapador, para fiestas patrias.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/destapador-viva-mexico-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "abejita-rosas-mama",
+    "nombre": "Abejita con rosas para mamá",
+    "descripcion": "Maceta con abejita y rosas de goma eva, para el Día de las Madres.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/abejita-rosas-mama-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "pandas-para-mama",
+    "nombre": "Pandas para mamá",
+    "descripcion": "Dulceros de panda con letrero de mamá.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/pandas-para-mama-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "manzana-dia-maestro",
+    "nombre": "Manzana para el Día del Maestro",
+    "descripcion": "Manzana roja con tortuguita de lentes y moño.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/manzana-dia-maestro-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "buhos-portalapices",
+    "nombre": "Búhos portalápices",
+    "descripcion": "Búhos de goma eva con lápices, de regalo para maestros.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/buhos-portalapices-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "buhos-graduacion",
+    "nombre": "Búhos de graduación",
+    "descripcion": "Búhos con birrete y diploma.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/buhos-graduacion-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "muneca-profesion-personalizada",
+    "nombre": "Muñeca personalizada de profesión",
+    "descripcion": "Doctora de goma eva con su nombre y cartilla de vista.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/muneca-profesion-personalizada-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "vaso-personalizado-hada",
+    "nombre": "Vaso personalizado con hada",
+    "descripcion": "Vaso con domo, chochitos de colores y nombre.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/vaso-personalizado-hada-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "libro-tela-personalizado",
+    "nombre": "Libro de tela personalizado",
+    "descripcion": "Libro sensorial de tela con nombres y cierre de hebilla.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/libro-tela-personalizado-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "bolsita-nombre-cupcake",
+    "nombre": "Bolsita con nombre y cupcake",
+    "descripcion": "Bolsa de goma eva lila con lunares y nombre.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/bolsita-nombre-cupcake-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "zapatilla-dulcera",
+    "nombre": "Zapatilla dulcera",
+    "descripcion": "Zapatilla de tacón rosa y negra con flor.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/zapatilla-dulcera-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "lechera-vintage",
+    "nombre": "Lechera vintage decorada",
+    "descripcion": "Lechera de lámina pintada con cenefa bordada.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/lechera-vintage-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "cucharas-cocina-granja",
+    "nombre": "Cucharas de cocina decoradas",
+    "descripcion": "Cucharas de madera con cerditos, vaquitas y gallinas.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/cucharas-cocina-granja-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "llavero-atrapasuenos",
+    "nombre": "Llavero atrapasueños",
+    "descripcion": "Atrapasueños amarillo con mariposas de colores.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/llavero-atrapasuenos-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "chocolates-cupula-cristal",
+    "nombre": "Chocolates en cúpula de cristal",
+    "descripcion": "Chocolates decorados en cúpula, con etiqueta de corazón.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/chocolates-cupula-cristal-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "elefante-de-circo",
+    "nombre": "Elefante de circo",
+    "descripcion": "Elefantito de goma eva sobre una pelota.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/elefante-de-circo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "mago-conejo-changuito",
+    "nombre": "Mago con conejo y changuito",
+    "descripcion": "Figuras de circo de goma eva.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/mago-conejo-changuito-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "caballero-pluma-marco",
+    "nombre": "Caballero con pluma y marco",
+    "descripcion": "Caballero de armadura con bigote, pluma y portarretrato plateado.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/caballero-pluma-marco-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "caja-futbol-americano",
+    "nombre": "Caja de futbol americano",
+    "descripcion": "Caja con campo y jugador de goma eva.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/caja-futbol-americano-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "maqueta-cuerpo-humano",
+    "nombre": "Maqueta del cuerpo humano",
+    "descripcion": "Torso con órganos y costillas en capas, para la escuela.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/maqueta-cuerpo-humano-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "disfraz-osito",
+    "nombre": "Disfraz de osito",
+    "descripcion": "Disfraz de felpa café con gorro de orejitas.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/disfraz-osito-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "disfraz-pez-amarillo",
+    "nombre": "Disfraz de pez amarillo",
+    "descripcion": "Disfraz acolchado de pez con aletas azules.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/disfraz-pez-amarillo-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "disfraz-pulpo-morado",
+    "nombre": "Disfraz de pulpo morado",
+    "descripcion": "Disfraz de terciopelo con tentáculos y gorro con ojos.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/disfraz-pulpo-morado-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "disfraz-astronauta",
+    "nombre": "Disfraz de astronauta",
+    "descripcion": "Disfraz blanco con casco y corona, para el Día del Niño.",
+    "categorias": [
+      "otros"
+    ],
+    "fotos": [
+      "otros/disfraz-astronauta-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false
+  },
+  {
+    "id": "pedido-personalizado",
+    "nombre": "Pedido personalizado",
+    "descripcion": "¿No encuentras lo que buscas? Cuéntale a Rox Bazart tu idea: la celebración, los colores, los nombres y para qué fecha lo necesitas.",
+    "categorias": [
+      "otros",
+      "navidad",
+      "thanksgiving",
+      "memory",
+      "san-valentin",
+      "tejidos",
+      "halloween-muertos"
+    ],
+    "fotos": [
+      "otros/pedido-personalizado-1"
+    ],
+    "precio": null,
+    "disponible": true,
+    "destacado": false,
+    "personalizado": true
+  }
+]
