@@ -167,12 +167,14 @@ function enlacePieza(id){
   return new URL('catalogo.html#' + encodeURIComponent(id), location.href).href;
 }
 
-function mensajePieza(datos, p){
-  if(p.personalizado) return '¡Hola! Vi la página de Rox Bazart y quiero hacer un pedido personalizado. Mi idea es: ';
-  return `¡Hola! Vi esta pieza en la página de Rox Bazart y quiero saber si está disponible:\n\n${lineaPieza(datos, p, 1)}\n\n¿Me compartes el precio y el tiempo de entrega?`;
+function lineaPieza(datos, p, cantidad){
+  if(p.personalizado) return `• ${cantidad} × ${p.nombre} (te cuento los detalles abajo)`;
+  const precio = typeof p.precio === 'number' && p.precio > 0 ? ' - ' + formatoPrecio.format(p.precio) + ' c/u' : '';
+  return `• ${cantidad} × ${p.nombre} (${nombreCategoria(datos, p.categorias[0])})${precio}\n  ${enlacePieza(p.id)}`;
 }
 
 function mensajePieza(datos, p){
+  if(p.personalizado) return '¡Hola! Vi la página de Rox Bazart y quiero hacer un pedido personalizado. Mi idea es: ';
   return `¡Hola! Vi esta pieza en la página de Rox Bazart y quiero saber si está disponible:\n\n${lineaPieza(datos, p, 1)}\n\n¿Me compartes el precio y el tiempo de entrega?`;
 }
 

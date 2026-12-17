@@ -41,6 +41,7 @@ function renderFiltrosGaleria(){
   document.getElementById('filtros_galeria').innerHTML = botones.map(([id, texto]) => {
     const obras = (id === 'todo' ? DATOS.productos : piezasDe(DATOS, id)).filter(p => !p.personalizado);
     const n = obras.reduce((s, p) => s + p.fotos.length, 0);
+    if(!n) return ''; //una temporada sin fotos (como Personalizado) no lleva filtro en la galeria
     return `<button type="button" class="filtro" data-temporada="${esc(id)}" aria-pressed="${id === temporada}">${esc(texto)}
        <span class="filtro-cuenta" aria-hidden="true">${n}</span><span class="visually-hidden"> (${n} ${plural(n, 'foto', 'fotos')})</span></button>`;
   }).join('');

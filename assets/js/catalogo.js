@@ -34,12 +34,20 @@ function escribirURL(){
 // ---------- filtros ----------
 function visibles(){
   const palabras = normalizar(filtro.texto).split(/\s+/).filter(Boolean);
-  return DATOS.productos.filter(p => {
+  const lista = DATOS.productos.filter(p => {
     if(filtro.temporada !== 'todo' && !p.categorias.includes(filtro.temporada)) return false;
     if(!palabras.length) return true;
     const texto = normalizar([p.nombre, p.descripcion, ...p.categorias.map(c => nombreCategoria(DATOS, c))].join(' '));
     return palabras.every(w => texto.includes(w));
   });
+  // "primero" en categorias.json: piezas que van al principio de esa temporada (por ejemplo, Pedido personalizado en Otros)
+  const cat = DATOS.categoria.get(filtro.temporada);
+  const primero = cat && Array.isArray(cat.primero) ? cat.primero : [];
+  if(primero.length){
+    const lugar = id => (primero.includes(id) ? primero.indexOf(id) : primero.length);
+    lista.sort((a, b) => lugar(a.id) - lugar(b.id)); //sort conserva el orden del json entre las demas
+  }
+  return lista;
 }
 
 function renderFiltros(){
@@ -208,7 +216,8 @@ function abrirPieza(id, desde){
   ultimoFoco = desde || document.activeElement;
   document.getElementById('modal_pieza_titulo').textContent = p.nombre;
   document.getElementById('modal_pieza_cuerpo').innerHTML = detalleHTML(p);
-  pintarAccionesDetalle();
+  try{ pintarAccionesDetalle(); }
+  catch(e){ console.error('No se pudieron pintar los botones del detalle:', e); } //el detalle se abre aunque falle un boton
   history.replaceState(null, '', location.pathname + location.search + '#' + encodeURIComponent(id)); //la direccion queda lista para compartir
   bootstrap.Modal.getOrCreateInstance(modalPieza).show();
 }

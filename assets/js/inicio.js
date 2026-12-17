@@ -99,7 +99,7 @@ function renderTemporadas(datos){
     .map(c => ({c: c, dias: diasPara(c.fecha, hoy)}))
     .sort((a, b) => a.dias - b.dias)
     .map(x => x.c);
-  const todoElAnio = datos.categorias.filter(c => !c.fecha);
+  const todoElAnio = datos.categorias.filter(c => !c.fecha && c.inicio !== false); //"inicio": false la deja solo en el catalogo
   document.getElementById('temporadas_fecha').innerHTML = conFecha.map(c => tarjetaTemporada(datos, c)).join('');
   document.getElementById('temporadas_anio').innerHTML = todoElAnio.map(c => tarjetaTemporada(datos, c)).join('');
 }
